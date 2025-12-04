@@ -1,0 +1,449 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C88D384-F63A-4E80-8533-5B264D2955C7}|Infrastructure\\Presistence Layer\\Presistence Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\infrastructure\\presistence layer\\repositories\\basketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C88D384-F63A-4E80-8533-5B264D2955C7}|Infrastructure\\Presistence Layer\\Presistence Layer.csproj|solutionrelative:infrastructure\\presistence layer\\repositories\\basketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\service\\basketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\service\\basketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\infrastructure\\presentation layer\\controllers\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|solutionrelative:infrastructure\\presentation layer\\controllers\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\customexceptionhandlermiddleware\\customexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\customexceptionhandlermiddleware\\customexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\entitys\\basket\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entitys\\basket\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\entitys\\basket\\customerbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entitys\\basket\\customerbasket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C88D384-F63A-4E80-8533-5B264D2955C7}|Infrastructure\\Presistence Layer\\Presistence Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\infrastructure\\presistence layer\\infrastructureapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C88D384-F63A-4E80-8533-5B264D2955C7}|Infrastructure\\Presistence Layer\\Presistence Layer.csproj|solutionrelative:infrastructure\\presistence layer\\infrastructureapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\servicemanager\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\servicemanager\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8508BB9F-14BD-4547-8EC5-1021FDF57F63}|Core\\Services Abstraction\\Services Abstraction Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services abstraction\\iservicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8508BB9F-14BD-4547-8EC5-1021FDF57F63}|Core\\Services Abstraction\\Services Abstraction Layer.csproj|solutionrelative:core\\services abstraction\\iservicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\infrastructure\\presentation layer\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|solutionrelative:infrastructure\\presentation layer\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\execptions\\basketnotfoundexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\execptions\\basketnotfoundexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\execptions\\productnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\execptions\\productnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\execptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\execptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\mappingprofiles\\basketmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\mappingprofiles\\basketmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8508BB9F-14BD-4547-8EC5-1021FDF57F63}|Core\\Services Abstraction\\Services Abstraction Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services abstraction\\ibasketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8508BB9F-14BD-4547-8EC5-1021FDF57F63}|Core\\Services Abstraction\\Services Abstraction Layer.csproj|solutionrelative:core\\services abstraction\\ibasketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\shared\\dtos\\basketdto\\basketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\basketdto\\basketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\shared\\dtos\\basketdto\\basketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\basketdto\\basketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\contracts\\ibasketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\contracts\\ibasketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\extentions\\webapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\extentions\\webapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\extentions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\extentions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\factory\\apiresponsefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\factory\\apiresponsefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 338,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T02:15:00.736Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomExceptionHandlerMiddleWare.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "RelativeToolTip": "TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:49:58.904Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Program.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\Program.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Program.cs",
+              "RelativeToolTip": "TalabatDemo\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAADgv0UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:02:43.438Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "TalabatDemo\\appsettings.json",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\appsettings.json",
+              "RelativeToolTip": "TalabatDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-03T22:34:36.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerBasket.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Entitys\\Basket\\CustomerBasket.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entitys\\Basket\\CustomerBasket.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Entitys\\Basket\\CustomerBasket.cs",
+              "RelativeToolTip": "Core\\Domain\\Entitys\\Basket\\CustomerBasket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:59:32.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BasketItem.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Entitys\\Basket\\BasketItem.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entitys\\Basket\\BasketItem.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Entitys\\Basket\\BasketItem.cs",
+              "RelativeToolTip": "Core\\Domain\\Entitys\\Basket\\BasketItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:59:21.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Basket.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\Basket.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presentation Layer\\Controllers\\Basket.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\Basket.cs",
+              "RelativeToolTip": "Infrastructure\\Presentation Layer\\Controllers\\Basket.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:16:46.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BasketService.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\Service\\BasketService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\Service\\BasketService.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\Service\\BasketService.cs",
+              "RelativeToolTip": "Core\\Services\\Service\\BasketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:45:28.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasketRepository.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\Repositories\\BasketRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presistence Layer\\Repositories\\BasketRepository.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\Repositories\\BasketRepository.cs*",
+              "RelativeToolTip": "Infrastructure\\Presistence Layer\\Repositories\\BasketRepository.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:13:08.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InfrastructureApplicationRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:07:17.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Execptions\\NotFoundException.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\NotFoundException.cs",
+              "RelativeToolTip": "Core\\Domain\\Execptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:55:03.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductNotFoundException.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\ProductNotFoundException.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Execptions\\ProductNotFoundException.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\ProductNotFoundException.cs",
+              "RelativeToolTip": "Core\\Domain\\Execptions\\ProductNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:55:05.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceManager.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "RelativeToolTip": "Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:17:59.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IServiceManager.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\IServiceManager.cs",
+              "RelativeDocumentMoniker": "Core\\Services Abstraction\\IServiceManager.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\IServiceManager.cs",
+              "RelativeToolTip": "Core\\Services Abstraction\\IServiceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:18:14.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BasketNotFoundExceptions.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\BasketNotFoundExceptions.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Execptions\\BasketNotFoundExceptions.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\BasketNotFoundExceptions.cs",
+              "RelativeToolTip": "Core\\Domain\\Execptions\\BasketNotFoundExceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:52:13.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BasketMappingProfile.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\MappingProfiles\\BasketMappingProfile.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\MappingProfiles\\BasketMappingProfile.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\MappingProfiles\\BasketMappingProfile.cs",
+              "RelativeToolTip": "Core\\Services\\MappingProfiles\\BasketMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:47:33.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BasketItemDTO.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\DTOS\\BasketDTO\\BasketItemDTO.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOS\\BasketDTO\\BasketItemDTO.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\DTOS\\BasketDTO\\BasketItemDTO.cs",
+              "RelativeToolTip": "Shared\\DTOS\\BasketDTO\\BasketItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:41:27.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BasketDTO.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\DTOS\\BasketDTO\\BasketDTO.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOS\\BasketDTO\\BasketDTO.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\DTOS\\BasketDTO\\BasketDTO.cs",
+              "RelativeToolTip": "Shared\\DTOS\\BasketDTO\\BasketDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:40:32.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IBasketService.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\IBasketService.cs",
+              "RelativeDocumentMoniker": "Core\\Services Abstraction\\IBasketService.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\IBasketService.cs",
+              "RelativeToolTip": "Core\\Services Abstraction\\IBasketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:37:56.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IBasketRepository.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Contracts\\IBasketRepository.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Contracts\\IBasketRepository.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Contracts\\IBasketRepository.cs",
+              "RelativeToolTip": "Core\\Domain\\Contracts\\IBasketRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:07:39.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WebApplicationRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "RelativeToolTip": "TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:27:29.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApiResponseFactory.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Factory\\ApiResponseFactory.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\Factory\\ApiResponseFactory.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Factory\\ApiResponseFactory.cs",
+              "RelativeToolTip": "TalabatDemo\\Factory\\ApiResponseFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:20:50.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "RelativeToolTip": "TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:15:41.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationServicesRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ApplicationServicesRegistration.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\ApplicationServicesRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ApplicationServicesRegistration.cs",
+              "RelativeToolTip": "Core\\Services\\ApplicationServicesRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T20:48:48.972Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 62,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

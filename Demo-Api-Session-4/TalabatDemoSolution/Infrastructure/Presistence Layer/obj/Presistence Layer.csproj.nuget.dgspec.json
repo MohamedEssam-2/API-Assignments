@@ -1,0 +1,378 @@
+{
+  "format": 1,
+  "restore": {
+    "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\Presistence Layer.csproj": {}
+  },
+  "projects": {
+    "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Domain.csproj",
+        "projectName": "Domain",
+        "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\Mohamed Essam\\.nuget\\packages\\",
+        "outputPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Mohamed Essam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\Services Abstraction Layer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\Services Abstraction Layer.csproj",
+        "projectName": "Services Abstraction Layer",
+        "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\Services Abstraction Layer.csproj",
+        "packagesPath": "C:\\Users\\Mohamed Essam\\.nuget\\packages\\",
+        "outputPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Mohamed Essam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\Shared.csproj": {
+                "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\Services Layer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\Services Layer.csproj",
+        "projectName": "Services Layer",
+        "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\Services Layer.csproj",
+        "packagesPath": "C:\\Users\\Mohamed Essam\\.nuget\\packages\\",
+        "outputPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Mohamed Essam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Domain.csproj": {
+                "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Domain.csproj"
+              },
+              "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\Services Abstraction Layer.csproj": {
+                "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\Services Abstraction Layer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[15.1.0, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\Presistence Layer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\Presistence Layer.csproj",
+        "projectName": "Presistence Layer",
+        "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\Presistence Layer.csproj",
+        "packagesPath": "C:\\Users\\Mohamed Essam\\.nuget\\packages\\",
+        "outputPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Mohamed Essam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\Services Layer.csproj": {
+                "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\Services Layer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "StackExchange.Redis": {
+              "target": "Package",
+              "version": "[2.10.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\Shared.csproj",
+        "projectName": "Shared",
+        "projectPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\Shared.csproj",
+        "packagesPath": "C:\\Users\\Mohamed Essam\\.nuget\\packages\\",
+        "outputPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Mohamed Essam\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
