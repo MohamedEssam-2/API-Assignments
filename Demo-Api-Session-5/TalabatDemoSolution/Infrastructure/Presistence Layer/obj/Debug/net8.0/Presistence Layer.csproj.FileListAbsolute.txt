@@ -1,0 +1,21 @@
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Presistence Layer.deps.json
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Presistence Layer.dll
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Presistence Layer.pdb
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Domain.dll
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Services Abstraction Layer.dll
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Services Layer.dll
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Shared.dll
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Services Layer.pdb
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Domain.pdb
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Services Abstraction Layer.pdb
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\bin\Debug\net8.0\Shared.pdb
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presistence Layer.csproj.AssemblyReference.cache
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presistence Layer.GeneratedMSBuildEditorConfig.editorconfig
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presistence Layer.AssemblyInfoInputs.cache
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presistence Layer.AssemblyInfo.cs
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presistence Layer.csproj.CoreCompileInputs.cache
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presiste.BD65149E.Up2Date
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presistence Layer.dll
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\refint\Presistence Layer.dll
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\Presistence Layer.pdb
+I:\vs projects c#\project-2\API\TalabatDemoSolution\Infrastructure\Presistence Layer\obj\Debug\net8.0\ref\Presistence Layer.dll

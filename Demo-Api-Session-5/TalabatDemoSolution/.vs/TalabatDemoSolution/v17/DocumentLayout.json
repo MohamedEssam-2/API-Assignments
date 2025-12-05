@@ -1,0 +1,380 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\infrastructure\\presentation layer\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|solutionrelative:infrastructure\\presentation layer\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\servicemanager\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\servicemanager\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8508BB9F-14BD-4547-8EC5-1021FDF57F63}|Core\\Services Abstraction\\Services Abstraction Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services abstraction\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8508BB9F-14BD-4547-8EC5-1021FDF57F63}|Core\\Services Abstraction\\Services Abstraction Layer.csproj|solutionrelative:core\\services abstraction\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\mappingprofiles\\identityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\mappingprofiles\\identityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\execptions\\addressnotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\execptions\\addressnotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\shared\\dtos\\identitydto\\addressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|solutionrelative:shared\\dtos\\identitydto\\addressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\entitys\\identitymodels\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\entitys\\identitymodels\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\infrastructure\\presentation layer\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{832E7304-9614-434C-9A80-47244770CDDF}|Infrastructure\\Presentation Layer\\Presentation Layer.csproj|solutionrelative:infrastructure\\presentation layer\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\contracts\\idataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\contracts\\idataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\extentions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\extentions\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\applicationservicesregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\extentions\\webapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\extentions\\webapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\services\\servicelayerassemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B3C3159-6A5E-4F44-B693-B673CE3043F0}|Core\\Services\\Services Layer.csproj|solutionrelative:core\\services\\servicelayerassemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C88D384-F63A-4E80-8533-5B264D2955C7}|Infrastructure\\Presistence Layer\\Presistence Layer.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\infrastructure\\presistence layer\\infrastructureapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C88D384-F63A-4E80-8533-5B264D2955C7}|Infrastructure\\Presistence Layer\\Presistence Layer.csproj|solutionrelative:infrastructure\\presistence layer\\infrastructureapplicationregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\shared\\authenticaion\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EC42C4E-9F82-4E19-B8E8-CE7BF3B7F86E}|Shared\\Shared.csproj|solutionrelative:shared\\authenticaion\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\talabatdemo\\customexceptionhandlermiddleware\\customexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{968D5B68-5139-48C0-8EB8-1686D1F475EE}|TalabatDemo\\TalabatDemo.csproj|solutionrelative:talabatdemo\\customexceptionhandlermiddleware\\customexceptionhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|i:\\vs projects c#\\project-2\\api\\talabatdemosolution\\core\\domain\\execptions\\usernotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7ECD86CA-25AB-4FDE-A27C-B8E3E2A9E5AD}|Core\\Domain\\Domain.csproj|solutionrelative:core\\domain\\execptions\\usernotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 366,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Infrastructure\\Presentation Layer\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T02:15:00.736Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CustomExceptionHandlerMiddleWare.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "RelativeToolTip": "TalabatDemo\\CustomExceptionHandlerMiddleWare\\CustomExceptionHandlerMiddleWare.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:49:58.904Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Program.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\Program.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Program.cs",
+              "RelativeToolTip": "TalabatDemo\\Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:02:43.438Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InfrastructureApplicationRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "RelativeToolTip": "Infrastructure\\Presistence Layer\\InfrastructureApplicationRegistration.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwB4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T11:58:24.626Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\AuthenticationService.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "Core\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAMwKIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:27:40.13Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserNotfoundException.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\UserNotfoundException.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Execptions\\UserNotfoundException.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\UserNotfoundException.cs",
+              "RelativeToolTip": "Core\\Domain\\Execptions\\UserNotfoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T13:30:23.145Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "Core\\Services Abstraction\\IAuthenticationService.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services Abstraction\\IAuthenticationService.cs",
+              "RelativeToolTip": "Core\\Services Abstraction\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAewAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:04:06.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Presentation Layer\\Controllers\\AuthenticationController.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Infrastructure\\Presentation Layer\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Infrastructure\\Presentation Layer\\Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAvwDgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T16:09:33.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Address.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Entitys\\IdentityModels\\Address.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Entitys\\IdentityModels\\Address.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Entitys\\IdentityModels\\Address.cs",
+              "RelativeToolTip": "Core\\Domain\\Entitys\\IdentityModels\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:03:03.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IdentityProfile.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\MappingProfiles\\IdentityProfile.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\MappingProfiles\\IdentityProfile.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\MappingProfiles\\IdentityProfile.cs",
+              "RelativeToolTip": "Core\\Services\\MappingProfiles\\IdentityProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:20:55.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddressDto.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\DTOS\\IdentityDto\\AddressDto.cs",
+              "RelativeDocumentMoniker": "Shared\\DTOS\\IdentityDto\\AddressDto.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\DTOS\\IdentityDto\\AddressDto.cs*",
+              "RelativeToolTip": "Shared\\DTOS\\IdentityDto\\AddressDto.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:02:49.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceManager.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "RelativeToolTip": "Core\\Services\\ServiceManager\\ServiceManager.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:06:46.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddressNotFound.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\AddressNotFound.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Execptions\\AddressNotFound.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Execptions\\AddressNotFound.cs",
+              "RelativeToolTip": "Core\\Domain\\Execptions\\AddressNotFound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T20:19:03.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IDataSeed.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Contracts\\IDataSeed.cs",
+              "RelativeDocumentMoniker": "Core\\Domain\\Contracts\\IDataSeed.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Domain\\Contracts\\IDataSeed.cs",
+              "RelativeToolTip": "Core\\Domain\\Contracts\\IDataSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T19:03:44.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WebApplicationRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "RelativeToolTip": "TalabatDemo\\Extentions\\WebApplicationRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T18:06:01.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ServiceLayerAssemblyReference.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ServiceLayerAssemblyReference.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\ServiceLayerAssemblyReference.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ServiceLayerAssemblyReference.cs",
+              "RelativeToolTip": "Core\\Services\\ServiceLayerAssemblyReference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T18:34:38.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationServicesRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ApplicationServicesRegistration.cs",
+              "RelativeDocumentMoniker": "Core\\Services\\ApplicationServicesRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Core\\Services\\ApplicationServicesRegistration.cs",
+              "RelativeToolTip": "Core\\Services\\ApplicationServicesRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:07:21.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "RelativeToolTip": "TalabatDemo\\Extentions\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T18:06:26.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "TalabatDemo\\appsettings.json",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\TalabatDemo\\appsettings.json",
+              "RelativeToolTip": "TalabatDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-05T18:31:38.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\Authenticaion\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "Shared\\Authenticaion\\JwtOptions.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\API\\TalabatDemoSolution\\Shared\\Authenticaion\\JwtOptions.cs",
+              "RelativeToolTip": "Shared\\Authenticaion\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T18:17:30.528Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 34,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
